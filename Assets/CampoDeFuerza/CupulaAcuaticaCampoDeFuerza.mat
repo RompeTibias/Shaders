@@ -38,18 +38,24 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Progreso: 1
     - _BaseWidth: 0.075
     - _FlowSpeed: 0.8
     - _FoamStrength: 0.65
-    - _Opacity: 0.58
+    - _NoiseDistosion: 0.5
+    - _NoiseScale: 25
+    - _Opacity: 0.579
+    - _Progreso: 1
     - _QueueControl: 0
     - _QueueOffset: 0
     - _RimStrength: 0.75
+    - _Speed: 0.5
     - _WaveScale: 13
+    - _With: 0.1
     m_Colors:
+    - _Color: {r: 0.025, g: 2.2, b: 2.8, a: 1}
     - _DeepColor: {r: 0.015, g: 0.14, b: 0.25, a: 1}
-    - _FoamColor: {r: 0.65, g: 1, b: 0.91, a: 1}
+    - _Estirar: {r: 3, g: 1, b: 0, a: 0}
+    - _FoamColor: {r: 0.6194968, g: 1, b: 0.9016677, a: 1}
     - _WaterColor: {r: 0.025, g: 0.55, b: 0.64, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
